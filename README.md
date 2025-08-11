@@ -1,0 +1,1 @@
+This Java file implements a Hadoop YARN scheduler and is located at /hadoop-2.7.6-src/hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-resourcemanager/src/main/java/org/apache/hadoop/yarn/server/resourcemanager/scheduler/CARL/CARLScheduler.java.
